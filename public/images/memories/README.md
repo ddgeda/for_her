@@ -1,7 +1,7 @@
 # Your photographs go here
 
-Add JPG, PNG, or WebP files, then set the corresponding `image` values in
-`config/anniversary.php` to paths such as `images/memories/our-first-date.webp`.
+Add JPG, PNG, or WebP files, then update the corresponding `src` values in
+`index.html` to paths such as `public/images/memories/our-first-date.webp`.
 
 Leave a value as `null` to keep its decorative, labelled placeholder.
 The site does not ship with sample couple photographs.
