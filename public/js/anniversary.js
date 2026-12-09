@@ -237,7 +237,7 @@
     }
     $('#send-love').addEventListener('click', () => {
         burstHearts();
-        $('#love-reply').textContent = 'And a little more. And a little more. Always. ♡';
+        $('#love-reply').textContent = 'And a little more. I always love you. ♡';
     });
 
     // Calendar days are calculated in the configured timezone, not the visitor's.
